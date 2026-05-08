@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: monospace;
+}
+ /* code css 50 % AI nha a iu */
+body {
+    background-color: #f4f4f9;
+    padding: 20px;
+}
+
+/* =========================================
+   KHU VỰC 1: GIỜ HỆ THỐNG NẰM TRÊN CÙNG
+========================================= */
+.world-time {
+    /* Xóa 100vh và absolute đi */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 30px 0;
+    margin-bottom: 40px;
+    border-bottom: 2px dashed #ccc; /* Thêm đường kẻ phân cách cho đẹp */
+}
+
+.real-time {
+    font-weight: bold;
+    font-size: 50px;
+    color: #333;
+    margin-top: 10px;
+}
+
+/* =========================================
+   KHU VỰC 2: CHIA 2 CỘT CHO BẤM GIỜ & ĐẾM NGƯỢC
+========================================= */
+main {
+    /* Tuyệt chiêu CSS Grid chia 2 cột đều nhau */
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto; /* Căn giữa toàn bộ */
+}
+
+.panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.panel h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* =========================================
+   THIẾT KẾ MẶT ĐỒNG HỒ TRÒN (Giữ nguyên ý tưởng của ông)
+========================================= */
+.time-display {
+    font-size: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    
+    /* Xóa absolute, để nó nằm bình thường */
+    margin-bottom: 30px; 
+    
+    width: 220px;
+    height: 220px;
+    background-color: #111;
+    box-shadow: 0 0 0 8px #ddd, 0 10px 25px rgba(0,0,0,0.5); /* Thêm shadow bóng bẩy */
+    border-radius: 50%;
+}
+

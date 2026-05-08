@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đồng Hồ Thời Gian</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <section class="panel world-time">
+        <h2>Giờ Hệ Thống Việt Nam</h2>
+        <h2 class="real-time">MM/DD/YY HH:MM:SS</h2>
+      </section>
+      <section class="panel stopwatch-panel">
+        <div class="time-display" id="stopwatch-display">00:00:00</div>
+        <div class="stopwatch-controls">
+          <h2>Đồng hồ bấm giờ</h2>
+          <button class="btn btn-start" id="start-sw">Bắt đầu</button>
+          <button class="btn btn-pause" id="pause-sw">Tạm dừng</button>
+          <button class="btn btn-record" id="record-sw">Lưu lượt</button>
+          <button class="btn btn-reset" id="reset-sw">Kết thúc (Reset)</button>
+        </div>
+
+        <div class="statistics">
+          <h3>Lượt bấm giờ:</h3>
+          <ul class="lap-list" id="sw-lap-list">
+            <li class="lap-item">Lượt 1: 00:00:15</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="panel countdown-panel">
+        <h2>Đếm Ngược (Countdown)</h2>
+
+        <div
+          class="time-display"
+          id="countdown-display"
+          style="color: #da251d; font-weight: bold"
+        >
+          00:00
+        </div>
+
+        <div
+          class="input-group"
+          style="
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+          "
+        >
+          <div>
+            <input
+              type="number"
+              id="input-min"
+              placeholder="Phút"
+              min="0"
+              style="
+                width: 80px;
+                padding: 10px;
+                border-radius: 8px;
+                border: 1px solid #ccc;
+                text-align: center;
+                font-size: 1.2rem;
+              "
+            />
+          </div>
+          <div style="font-size: 1.5rem; font-weight: bold; line-height: 45px">
+            :
+          </div>
+          <div>
+            <input
+              type="number"
+              id="input-sec"
+              placeholder="Giây"
+              min="0"
+              max="59"
+              style="
+                width: 80px;
+                padding: 10px;
+                border-radius: 8px;
+                border: 1px solid #ccc;
+                text-align: center;
+                font-size: 1.2rem;
+              "
+            />
+          </div>
+        </div>
+
+        <div class="controls countdown-controls">
+          <button class="btn btn-start" id="start-cd">Bắt đầu</button>
+          <button class="btn btn-pause" id="pause-cd">Tạm dừng</button>
+          <button class="btn btn-reset" id="reset-cd">Kết thúc</button>
+        </div>
+      </section>
+    </main>
+    <footer></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
